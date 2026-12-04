@@ -3,6 +3,9 @@ const cors = require("cors");
 const session = require("express-session");
 const SQLiteSessionStore = require("./sessionStore");
 const authRoutes = require("./routes/auth");
+const playerRoutes = require("./routes/player");
+const coinRoutes = require("./routes/coins");
+const gamesRoutes = require("./routes/games");
 require("dotenv").config();
 
 const app = express();
@@ -85,6 +88,9 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
+app.use("/api/player", playerRoutes);
+app.use("/api/coins", coinRoutes);
+app.use("/api/games", gamesRoutes);
 
 app.use((error, req, res, next) => {
   console.error("API error:", error);
