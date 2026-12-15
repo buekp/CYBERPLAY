@@ -1,0 +1,205 @@
+
+.app-shell {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  display: flex;
+  width: 100%;
+  min-height: var(--header-height);
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 10px clamp(18px, 5vw, 76px);
+  border-bottom: 1px solid rgba(255, 223, 89, 0.2);
+  background: rgba(11, 11, 13, 0.97);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.app-header::after {
+  position: absolute;
+  right: 5%;
+  bottom: -1px;
+  left: 5%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(160, 0, 0, 0.8),
+    rgba(255, 223, 89, 0.65),
+    transparent
+  );
+  content: "";
+}
+
+.app-brand {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+}
+
+.app-brand-logo {
+  width: clamp(145px, 17vw, 205px);
+  max-height: 58px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.app-header-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2vw, 26px);
+}
+
+.app-coin-display {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 223, 89, 0.35);
+  background: rgba(255, 223, 89, 0.045);
+}
+
+.app-coin-icon {
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+
+.app-coin-value {
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-coin-label {
+  color: var(--text-muted);
+  font-family: var(--font-heading);
+  font-size: 0.52rem;
+  letter-spacing: 0.8px;
+}
+
+.app-profile-link {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 10px;
+  padding-left: 18px;
+  border-left: 1px solid var(--border);
+  transition: color var(--transition-fast);
+}
+
+.app-profile-link:hover {
+  color: var(--gold);
+}
+
+.app-profile-avatar {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border: 1px solid rgba(255, 223, 89, 0.65);
+  color: var(--gold);
+  background: rgba(255, 223, 89, 0.06);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.app-profile-name {
+  max-width: 130px;
+  overflow: hidden;
+  color: var(--text-secondary);
+  font-family: var(--font-heading);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-profile-arrow {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.app-shell-main {
+  width: 100%;
+  min-height: calc(100vh - var(--header-height));
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    min-height: var(--header-height);
+    padding: 8px 16px;
+  }
+
+  .app-brand-logo {
+    width: 132px;
+    max-height: 44px;
+  }
+
+  .app-header-actions {
+    gap: 10px;
+  }
+
+  .app-coin-display {
+    min-height: 36px;
+    gap: 6px;
+    padding: 0 9px;
+  }
+
+  .app-coin-value {
+    font-size: 0.72rem;
+  }
+
+  .app-coin-label {
+    display: none;
+  }
+
+  .app-profile-link {
+    min-height: 36px;
+    gap: 7px;
+    padding-left: 10px;
+  }
+
+  .app-profile-avatar {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+  }
+
+  .app-profile-name,
+  .app-profile-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .app-header {
+    padding-right: 11px;
+    padding-left: 11px;
+  }
+
+  .app-brand-logo {
+    width: 112px;
+  }
+
+  .app-header-actions {
+    gap: 7px;
+  }
+
+  .app-coin-display {
+    padding: 0 7px;
+  }
+}

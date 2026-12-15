@@ -41,6 +41,11 @@ export const authApi = {
     })
 };
 
+export const playerApi = {
+  getProfile: () =>
+    request("/api/player/profile")
+};
+
 export const gameApi = {
   startPixelBlaster: () =>
     request("/api/games/pixel-blaster/start", {
