@@ -1,0 +1,49 @@
+:root {
+  color-scheme: dark;
+
+  --bg: #0b0b0d;
+  --bg-secondary: #111114;
+  --surface: #17171b;
+  --surface-raised: #1e1e23;
+  --surface-hover: #27272d;
+  --graphite: #29292f;
+
+  --crimson: #a00000;
+  --crimson-light: #d00000;
+  --crimson-bright: #ef2525;
+  --gold: #ffdf59;
+  --gold-dark: #c9a928;
+
+  --text: #f5f5f5;
+  --text-secondary: #c4c4c9;
+  --text-muted: #85858e;
+  --border: #303037;
+  --border-strong: #45454e;
+
+  --font-heading: "Orbitron", sans-serif;
+  --font-body: "Rajdhani", sans-serif;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  --shadow-red: 0 0 24px rgba(160, 0, 0, 0.22);
+  --shadow-gold: 0 0 20px rgba(255, 223, 89, 0.12);
+  --shadow-panel: 0 18px 55px rgba(0, 0, 0, 0.32);
+
+  --transition-fast: 0.18s ease;
+  --transition-normal: 0.28s ease;
+  --transition-slow: 0.4s ease;
+
+  --container-width: 1440px;
+  --content-width: 1240px;
+  --header-height: 76px;
+
+  --z-base: 1;
+  --z-header: 20;
+  --z-dropdown: 30;
+  --z-overlay: 40;
+  --z-modal: 50;
+}
